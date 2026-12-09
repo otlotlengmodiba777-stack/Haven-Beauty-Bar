@@ -67,10 +67,12 @@ nav a.active{color:var(--green)}
 .band+section,.pagehead+section{padding-top:50px}
 .band b{color:#ecd6a2}
 .tint{background:#eef3ef}
-.cta{background:linear-gradient(135deg,var(--green),var(--green-d));color:#fff;text-align:center;padding:70px 0}
+
+.cta{background:linear-gradient(135deg,#c9ab6b,#b8985a);color:var(--green-d);text-align:center;padding:70px 0}
 .cta h2{font-size:clamp(32px,4.5vw,46px);margin-bottom:10px}
-.cta p{opacity:.88;margin:0 0 26px}
-.btn.white{background:#fff;color:var(--green-d);border-color:#fff}
+.cta p{opacity:.9;margin:0 0 26px}
+.btn.white{background:var(--green-d);color:#fff;border-color:var(--green-d)}
+
 footer a{color:#d5e2d9;text-decoration:none}
 footer a:hover{color:#fff;text-decoration:underline}
 .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:40px}
@@ -83,3 +85,42 @@ footer li{margin-bottom:8px}
 .fbar{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;padding-bottom:24px;text-align:center;font-size:13px}
 .fbar a{color:#ecd6a2}
 @media(max-width:860px){.fgrid{grid-template-columns:1fr}}
+
+.pagehead.services-hero{background:linear-gradient(rgba(27,48,37,.55),rgba(27,48,37,.55)),url("HBB Photos/massage stones.jpeg") center/cover no-repeat;min-height:420px;padding:0;display:flex;align-items:center;justify-content:center}
+.services-hero .head{margin:0;padding:0 24px}
+.services-hero .head small{color:#ecd6a2}
+.services-hero .head h2{color:#fff}
+.services-hero .head p{color:#e8efe9}
+.contact-hero{background:linear-gradient(rgba(27,48,37,.55),rgba(27,48,37,.55)),url("HBB Photos/skincare.jpeg") center/cover no-repeat;min-height:440px;padding:0 0 70px;display:flex;align-items:center;justify-content:center;position:relative}
+.contact-hero:before{display:none}
+.contact-hero .head{margin:0;padding:0 24px;position:relative}
+.contact-hero .head small{color:#ecd6a2}
+.contact-hero .head h2{color:#fff}
+.contact-hero .head p{color:#e8efe9}
+.contact-hero .head small,.contact-hero .head h2,.contact-hero .head p{color:var(--green-d)}
+.contact-sec{padding-top:0!important}
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:-70px;position:relative}
+.ccard{background:#fff;border-radius:18px;border-top:4px solid var(--gold);padding:34px 24px;text-align:center;box-shadow:0 8px 26px rgba(0,0,0,.08);display:flex;flex-direction:column;align-items:center;gap:8px}
+.ccard h3{font-size:26px}
+.ccard p{margin:0 0 10px;color:var(--mute)}
+.ico{width:62px;height:62px;border-radius:50%;background:linear-gradient(135deg,#ecdcb2,#b8985a);display:grid;place-items:center;font-size:26px;margin-bottom:6px}
+.cwrap{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;margin-top:40px}
+.mapbox{border:3px solid var(--gold);border-radius:20px;overflow:hidden;min-height:340px}
+.mapbox iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+.gpanel{background:linear-gradient(160deg,#ecdcb2,#c9ab6b);color:var(--green-d);border-radius:20px;padding:36px 32px}
+.gpanel h3{font-size:32px;margin-bottom:14px}
+.gpanel ul{list-style:none;margin:0;padding:0}
+.gpanel li{padding-left:28px;position:relative;margin-bottom:14px}
+.gpanel li:before{content:"✦";position:absolute;left:0;color:var(--green-d)}
+@media(max-width:860px){.cgrid,.cwrap{grid-template-columns:1fr}}
+.ccard{background:linear-gradient(160deg,var(--green),var(--green-d));border-top:4px solid var(--gold);color:#fff}
+.ccard h3{color:#fff}
+.ccard p{color:#d5e2d9}
+.ccard .btn{border-color:#ecd6a2;color:#ecd6a2;background:none}
+.ccard .btn:hover{background:#ecd6a2;color:var(--green-d)}
+.ccard .btn.fill{background:#ecd6a2;border-color:#ecd6a2;color:var(--green-d)}
+.booking-hero{background:linear-gradient(rgba(27,48,37,.55),rgba(27,48,37,.55)),url("HBB Photos/download.jpeg") center/cover no-repeat;min-height:420px;padding:0;display:flex;align-items:center;justify-content:center}
+.booking-hero .head{margin:0;padding:0 24px}
+.booking-hero .head small{color:#ecd6a2}
+.booking-hero .head h2{color:#fff}
+.booking-hero .head p{color:#e8efe9}

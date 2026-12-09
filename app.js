@@ -27,3 +27,52 @@ if(f){let time='';const svc=$('#svc');
   ok.textContent='';const a=document.createElement('a');a.className='btn fill';a.target='_blank';a.rel='noopener';
   a.href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(m);a.textContent='Send request on WhatsApp';
   ok.append('Almost done! ',a);window.open(a.href,'_blank')})}
+const burger=$('.burger'),menu=$('header nav');
+if(burger){
+ burger.onclick=()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
+ menu.querySelectorAll('a').forEach(a=>a.onclick=()=>menu.classList.remove('open'));
+}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;cursor:pointer;position:relative}
+.burger span,.burger:before,.burger:after{content:"";position:absolute;left:11px;right:11px;height:2px;background:var(--green);border-radius:2px}
+.burger:before{top:14px}
+.burger span{top:21px}
+.burger:after{top:28px}
+img{max-width:100%}
+input,select,textarea{font-size:16px}
+
+@media(max-width:860px){
+ .wrap{padding:0 20px}
+ .top .wrap{justify-content:center}
+ .top .wrap span:last-child{display:none}
+ header .wrap{height:68px}
+ .burger{display:block}
+ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 20px;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.08)}
+ header nav.open{display:flex}
+ header nav a:not(.btn){display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+ header nav .btn{text-align:center;margin-top:16px}
+ .logo b{font-size:19px}
+ section{padding:56px 0}
+ .head{margin-bottom:32px}
+ .hero{padding:40px 0 50px}
+ .hero .wrap{gap:36px}
+ .hero p{font-size:17px}
+ .hero .btns .btn{flex:1;text-align:center;padding:12px 16px}
+ .tile{min-height:150px;font-size:19px}
+ .tile:first-child{min-height:320px}
+ .band{padding:36px 0}
+ .band b{font-size:26px}
+ .cta{padding:54px 0}
+ .pagehead.services-hero,.booking-hero,.contact-hero{min-height:300px}
+ .contact-hero{padding-bottom:70px}
+ .cgrid{margin-top:-50px}
+ .mapbox,.mapbox iframe{min-height:280px}
+ .gpanel{padding:28px 24px}
+ .fgrid{gap:28px}
+}
+
+@media(max-width:480px){
+ .logo b{font-size:17px}
+ .mark{width:40px;height:40px}
+ .band .wrap{gap:26px 12px}
+ .btn{padding:12px 22px}
+}
