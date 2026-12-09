@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Booking · Haven Beauty Boutique</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top"><div class="wrap"><span>Hours to be confirmed · 069 323 5842</span><span>Glen Austin, Johannesburg</span></div></div>
+<header><div class="wrap">
+<a class="logo" href="index.html"><span class="mark">H</span><b>Haven Beauty Boutique</b></a>
+<nav><a href="index.html">Home</a><a href="services.html">Services</a><a href="booking.html" class="active">Booking</a><a href="contact.html">Contact</a><a class="btn fill" href="booking.html">Book Now</a></nav>
+</div></header>
+<div class="pagehead"><div class="head"><small>Appointments</small><h2>Request your booking</h2><p>We'll confirm your slot by call or WhatsApp.</p></div></div><section class="tint"><div class="wrap">
+<form id="f">
+<div class="full"><label for="svc">Service</label><select id="svc" required></select></div>
+<div><label for="date">Preferred date</label><input type="date" id="date" required></div>
+<div><label for="name">Your name</label><input id="name" required autocomplete="name"></div>
+<div class="full"><label>Preferred time</label><div class="slots" id="slots"></div></div>
+<div class="full"><label for="phone">Phone / WhatsApp</label><input id="phone" type="tel" required autocomplete="tel"></div>
+<div class="full"><label for="note">Notes (optional)</label><textarea id="note" rows="3"></textarea></div>
+<div class="full" style="text-align:center"><button class="btn fill" type="submit">Send Booking Request</button></div>
+<div class="msg" id="ok" hidden></div>
+</form></div></section>
+<footer>
+<div class="wrap fgrid">
+<div><a class="logo flogo" href="index.html"><span class="mark">H</span><b>Haven Beauty Boutique</b></a><p>Facials, skincare and self-care in a calm, welcoming space.</p></div>
+<div><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="booking.html">Book Now</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h4>Find Us</h4><p>172 Allan Rd, Glen Austin AH<br>Johannesburg, 1685</p><p><a href="tel:+27693235842">069 323 5842</a></p></div>
+</div>
+<div class="wrap fbar">© 2026 · Copyrights reserved by <a href="https://www.beyyondtech.co.za" target="_blank" rel="noopener">Beyyond Tech</a></div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
